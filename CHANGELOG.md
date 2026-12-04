@@ -2,10 +2,20 @@
 
 ## [Unreleased](https://github.com/buluma/ansible-role-postgresql_replication/tree/HEAD)
 
-[Full Changelog](https://github.com/buluma/ansible-role-postgresql_replication/compare/26.10.9...HEAD)
+[Full Changelog](https://github.com/buluma/ansible-role-postgresql_replication/compare/26.11.0...HEAD)
 
 **Merged pull requests:**
 
+- ANS-94: Pin the deb822 PostgreSQL dependency [\#31](https://github.com/buluma/ansible-role-postgresql_replication/pull/31) ([buluma](https://github.com/buluma))
+- build\(deps\): bump ansible/ansible-lint from 26.11.0 to 26.11.1 [\#30](https://github.com/buluma/ansible-role-postgresql_replication/pull/30) ([dependabot[bot]](https://github.com/apps/dependabot))
+
+## [26.11.0](https://github.com/buluma/ansible-role-postgresql_replication/tree/26.11.0) (2026-11-22)
+
+[Full Changelog](https://github.com/buluma/ansible-role-postgresql_replication/compare/26.10.9...26.11.0)
+
+**Merged pull requests:**
+
+- Update CHANGELOG.md [\#29](https://github.com/buluma/ansible-role-postgresql_replication/pull/29) ([github-actions[bot]](https://github.com/apps/github-actions))
 - ANS-70: Fix changelog workflow [\#28](https://github.com/buluma/ansible-role-postgresql_replication/pull/28) ([buluma](https://github.com/buluma))
 - Bump release-drafter/release-drafter from 7.10.0 to 7.11.0 [\#27](https://github.com/buluma/ansible-role-postgresql_replication/pull/27) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump ansible/ansible-lint from 26.10.1 to 26.11.0 [\#26](https://github.com/buluma/ansible-role-postgresql_replication/pull/26) ([dependabot[bot]](https://github.com/apps/dependabot))
