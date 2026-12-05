@@ -13,7 +13,7 @@
     # Computed per-host so master and replica each point at the other node,
     # rather than a fixed global value.
     postgresql_replication__other_nodes: "{{ groups[postgresql_replication__group] | difference([inventory_hostname]) }}"
-    postgresql_replication__master_node_address: "{{ hostvars[groups[postgresql_replication__group_master][0]]['ansible_default_ipv4']['address'] }}"
+    postgresql_replication__master_node_address: "{{ hostvars[groups[postgresql_replication__group_master][0]]['ansible_facts']['default_ipv4']['address'] }}"
   roles:
     # enix.postgresql has to run in the same play as our role, not in
     # prepare.yml: its postgresql__* vars come from its own vars/main.yml,
