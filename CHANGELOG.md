@@ -6,6 +6,8 @@
 
 **Merged pull requests:**
 
+- ANS-93: Read PostgreSQL replication test facts explicitly [\#33](https://github.com/buluma/ansible-role-postgresql_replication/pull/33) ([buluma](https://github.com/buluma))
+- Update CHANGELOG.md [\#32](https://github.com/buluma/ansible-role-postgresql_replication/pull/32) ([github-actions[bot]](https://github.com/apps/github-actions))
 - ANS-94: Pin the deb822 PostgreSQL dependency [\#31](https://github.com/buluma/ansible-role-postgresql_replication/pull/31) ([buluma](https://github.com/buluma))
 - build\(deps\): bump ansible/ansible-lint from 26.11.0 to 26.11.1 [\#30](https://github.com/buluma/ansible-role-postgresql_replication/pull/30) ([dependabot[bot]](https://github.com/apps/dependabot))
 
