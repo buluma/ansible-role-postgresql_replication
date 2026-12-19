@@ -6,6 +6,8 @@
 
 **Merged pull requests:**
 
+- build\(deps\): bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 [\#35](https://github.com/buluma/ansible-role-postgresql_replication/pull/35) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update CHANGELOG.md [\#34](https://github.com/buluma/ansible-role-postgresql_replication/pull/34) ([github-actions[bot]](https://github.com/apps/github-actions))
 - ANS-93: Read PostgreSQL replication test facts explicitly [\#33](https://github.com/buluma/ansible-role-postgresql_replication/pull/33) ([buluma](https://github.com/buluma))
 - Update CHANGELOG.md [\#32](https://github.com/buluma/ansible-role-postgresql_replication/pull/32) ([github-actions[bot]](https://github.com/apps/github-actions))
 - ANS-94: Pin the deb822 PostgreSQL dependency [\#31](https://github.com/buluma/ansible-role-postgresql_replication/pull/31) ([buluma](https://github.com/buluma))
