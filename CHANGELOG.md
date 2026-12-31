@@ -6,6 +6,9 @@
 
 **Merged pull requests:**
 
+- Stop Release Drafter running on Dependabot and Renovate branch pushes [\#37](https://github.com/buluma/ansible-role-postgresql_replication/pull/37) ([buluma](https://github.com/buluma))
+- build\(deps\): bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 [\#35](https://github.com/buluma/ansible-role-postgresql_replication/pull/35) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update CHANGELOG.md [\#34](https://github.com/buluma/ansible-role-postgresql_replication/pull/34) ([github-actions[bot]](https://github.com/apps/github-actions))
 - ANS-93: Read PostgreSQL replication test facts explicitly [\#33](https://github.com/buluma/ansible-role-postgresql_replication/pull/33) ([buluma](https://github.com/buluma))
 - Update CHANGELOG.md [\#32](https://github.com/buluma/ansible-role-postgresql_replication/pull/32) ([github-actions[bot]](https://github.com/apps/github-actions))
 - ANS-94: Pin the deb822 PostgreSQL dependency [\#31](https://github.com/buluma/ansible-role-postgresql_replication/pull/31) ([buluma](https://github.com/buluma))
@@ -24,6 +27,7 @@
 - Bump ansible/ansible-lint from 26.10.0 to 26.10.1 [\#25](https://github.com/buluma/ansible-role-postgresql_replication/pull/25) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump ansible/ansible-lint from 26.9.0 to 26.10.0 [\#24](https://github.com/buluma/ansible-role-postgresql_replication/pull/24) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump release-drafter/release-drafter from 7.9.0 to 7.10.0 [\#23](https://github.com/buluma/ansible-role-postgresql_replication/pull/23) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Bump ansible/ansible-lint from 26.2.0 to 26.3.0 [\#14](https://github.com/buluma/ansible-role-postgresql_replication/pull/14) ([dependabot[bot]](https://github.com/apps/dependabot))
 
 ## [26.10.9](https://github.com/buluma/ansible-role-postgresql_replication/tree/26.10.9) (2026-10-05)
 
@@ -57,7 +61,6 @@
 
 **Merged pull requests:**
 
-- Bump ansible/ansible-lint from 26.2.0 to 26.3.0 [\#14](https://github.com/buluma/ansible-role-postgresql_replication/pull/14) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump ansible/ansible-lint from 26.1.1 to 26.2.0 [\#12](https://github.com/buluma/ansible-role-postgresql_replication/pull/12) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump actions/checkout from 4 to 6 [\#11](https://github.com/buluma/ansible-role-postgresql_replication/pull/11) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump buluma/molecule-action from 24.2.0 to 24.6.17 [\#10](https://github.com/buluma/ansible-role-postgresql_replication/pull/10) ([dependabot[bot]](https://github.com/apps/dependabot))
